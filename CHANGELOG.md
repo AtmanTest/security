@@ -1,5 +1,19 @@
 # Journal des versions
 
+## 1.0.1 — 27/11/2026
+
+- Marquise des dernières failles : fondu aux deux extrémités (le texte coupé au
+  milieu d'un mot se lisait comme un défaut).
+- Parseur JSON : se place en locale C, sinon `strtod` lit « 2.5 » comme « 2 » et
+  toute la collecte échoue sous locale française (les trois voies restaient
+  vides dans la fenêtre alors que `--info` lisait très bien le cache).
+- Répartition par gravité : les entrées sans CVSS (KEV) sont comptées à part au
+  lieu de gonfler la classe « faible ».
+- Mode compact sous 780 px de large : une voie à la fois, rotation de 16 s ; la
+  colonne hacks disparaît sous 1 200 px (touche `h`).
+- Cadence pilotée par le temps CPU réel (`/proc/self/stat`) au lieu d'une
+  horloge fixe.
+
 ## 1.0.0 — 27/11/2026
 
 Première livraison du mur.

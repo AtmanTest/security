@@ -7,7 +7,7 @@
 #include <stddef.h>
 
 #define APP_ID      "org.taz.security"
-#define APP_VERSION "1.0.0"
+#define APP_VERSION "1.0.1"
 
 #define MAX_IT   560
 #define MAX_HACK 160

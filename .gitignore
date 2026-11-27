@@ -1,0 +1,4 @@
+security
+*.o
+captures/*.png
+!/captures/.keep

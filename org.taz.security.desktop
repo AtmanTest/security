@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=SECURITY
+GenericName=Mur de veille des failles
+Comment=Failles exploitées Windows, macOS et Linux en défilement continu, et hacks en cours
+Comment[fr]=Veille temps réel : failles exploitées par système et victimes de rançongiciels
+Exec=/home/taz/.local/bin/security
+Icon=security
+Terminal=false
+Categories=System;Security;Monitor;
+Keywords=securite;securite;cve;faille;vulnerabilite;kev;nvd;epss;ransomware;hack;veille;
+StartupWMClass=org.taz.security
+StartupNotify=true

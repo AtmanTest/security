@@ -1,0 +1,1822 @@
+{
+ "resultsPerPage": 12,
+ "startIndex": 0,
+ "totalResults": 42,
+ "format": "NVD_CVE",
+ "version": "2.0",
+ "timestamp": "2026-11-27T20:42:22.136",
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2026-121034",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:06.593",
+    "lastModified": "2026-11-09T13:08:04.280",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Use after free in Views in Google Chrome on on Windows prior to 157.0.8103.38 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+        "baseScore": 9.6,
+        "baseSeverity": "CRITICAL",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 6.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T00:00:00+00:00",
+        "id": "CVE-2026-121034",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-416"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/577400880",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121037",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:07.000",
+    "lastModified": "2026-11-05T15:38:58.840",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 157.0.8103.38 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+        "baseScore": 9.6,
+        "baseSeverity": "CRITICAL",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 6.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T04:56:57.296350Z",
+        "id": "CVE-2026-121037",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-787"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/569415790",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121162",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:24.050",
+    "lastModified": "2026-11-05T14:51:54.403",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "UI misrepresentation in Notifications in Google Chrome on on Windows prior to 157.0.8103.38 allowed a remote attacker leveraging social engineering to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L",
+        "baseScore": 5.4,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "LOW",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "LOW"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 2.5
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T21:00:24.370490Z",
+        "id": "CVE-2026-121162",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-451"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/563362904",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-115336",
+    "sourceIdentifier": "security@progress.com",
+    "published": "2026-11-09T17:17:10.903",
+    "lastModified": "2026-11-18T17:59:23.857",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Incorrect quota accounting in Progress Software WS_FTP Server releases prior to 2025.0.5 on Windows could allow an authenticated user with upload and delete permissions to exceed storage quotas, potentially causing denial of service."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security@progress.com",
+      "affectedData": [
+       {
+        "vendor": "Progress Software",
+        "product": "WS_FTP Server",
+        "defaultStatus": "unaffected",
+        "platforms": [
+         "Windows"
+        ],
+        "versions": [
+         {
+          "version": "2025.0.0",
+          "lessThan": "2025.0.5",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security@progress.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 6.5,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "NONE",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 3.6
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-12T17:01:46.220349Z",
+        "id": "CVE-2026-115336",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@progress.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-682"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:progress:ws_ftp_server:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "10.0.5",
+          "matchCriteriaId": "2C102F52-8D8B-48FC-9511-9690D97E91D8"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://community.progress.com/s/article/WS-FTP-Server-Service-Pack-November-2026",
+      "source": "security@progress.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-115337",
+    "sourceIdentifier": "security@progress.com",
+    "published": "2026-11-09T17:17:11.100",
+    "lastModified": "2026-11-18T17:57:51.920",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Improper access control in Progress WS_FTP Server versions prior to 2025.0.5 could allow an authenticated user with certain folder-management permissions to bypass access restrictions and access or modify files belonging to other users."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security@progress.com",
+      "affectedData": [
+       {
+        "vendor": "Progress Software",
+        "product": "WS_FTP Server",
+        "defaultStatus": "unaffected",
+        "platforms": [
+         "Windows"
+        ],
+        "versions": [
+         {
+          "version": "2025.0.0",
+          "lessThan": "2025.0.5",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security@progress.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+        "baseScore": 6.3,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "LOW",
+        "integrityImpact": "LOW",
+        "availabilityImpact": "LOW"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 3.4
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+        "baseScore": 8.1,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 5.2
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-09T17:11:17.517415Z",
+        "id": "CVE-2026-115337",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@progress.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-863"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:progress:ws_ftp_server:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "10.0.5",
+          "matchCriteriaId": "2C102F52-8D8B-48FC-9511-9690D97E91D8"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://community.progress.com/s/article/WS-FTP-Server-Service-Pack-November-2026",
+      "source": "security@progress.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-115338",
+    "sourceIdentifier": "security@progress.com",
+    "published": "2026-11-09T17:17:11.240",
+    "lastModified": "2026-11-18T17:52:55.030",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Insufficient protection of communications in Progress WS_FTP Server versions prior to 2025.0.5 could allow a network attacker to intercept sensitive information or modify requests when unencrypted connections are used."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security@progress.com",
+      "affectedData": [
+       {
+        "vendor": "Progress Software",
+        "product": "WS_FTP Server",
+        "defaultStatus": "unaffected",
+        "platforms": [
+         "Windows"
+        ],
+        "versions": [
+         {
+          "version": "0",
+          "lessThan": "2025.0.5",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security@progress.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "baseScore": 8.1,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "HIGH",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.2,
+       "impactScore": 5.9
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "baseScore": 9.8,
+        "baseSeverity": "CRITICAL",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 3.9,
+       "impactScore": 5.9
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-10T04:56:19.089659Z",
+        "id": "CVE-2026-115338",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@progress.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-319"
+       },
+       {
+        "lang": "en",
+        "value": "CWE-345"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:progress:ws_ftp_server:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "10.0.5",
+          "matchCriteriaId": "2C102F52-8D8B-48FC-9511-9690D97E91D8"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://community.progress.com/s/article/WS-FTP-Server-Service-Pack-November-2026",
+      "source": "security@progress.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-115339",
+    "sourceIdentifier": "security@progress.com",
+    "published": "2026-11-09T17:17:11.380",
+    "lastModified": "2026-11-18T17:51:50.860",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Insufficient resource limits in Progress Software WS_FTP Server releases prior to 2025.0.5 on Windows could allow an unauthenticated remote attacker to cause denial of service."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security@progress.com",
+      "affectedData": [
+       {
+        "vendor": "Progress Software",
+        "product": "WS_FTP Server",
+        "defaultStatus": "unaffected",
+        "platforms": [
+         "Windows"
+        ],
+        "versions": [
+         {
+          "version": "0",
+          "lessThan": "2025.0.5",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security@progress.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 7.5,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "NONE",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 3.9,
+       "impactScore": 3.6
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-12T17:02:35.221415Z",
+        "id": "CVE-2026-115339",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "yes"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@progress.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-770"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:progress:ws_ftp_server:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "10.0.5",
+          "matchCriteriaId": "2C102F52-8D8B-48FC-9511-9690D97E91D8"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://community.progress.com/s/article/WS-FTP-Server-Service-Pack-November-2026",
+      "source": "security@progress.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-115340",
+    "sourceIdentifier": "security@progress.com",
+    "published": "2026-11-09T17:17:11.520",
+    "lastModified": "2026-11-18T17:50:16.600",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Progress Software WS_FTP Server versions prior to 2025.0.5 on Windows may write sensitive user credential and session data to a temporary file during file transfer operations."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security@progress.com",
+      "affectedData": [
+       {
+        "vendor": "Progress Software",
+        "product": "WS_FTP Server",
+        "defaultStatus": "unaffected",
+        "platforms": [
+         "Windows"
+        ],
+        "versions": [
+         {
+          "version": "0",
+          "lessThan": "2025.0.5",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security@progress.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+        "baseScore": 7.1,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 5.2
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-12T16:47:38.585254Z",
+        "id": "CVE-2026-115340",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@progress.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-312"
+       },
+       {
+        "lang": "en",
+        "value": "CWE-522"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:progress:ws_ftp_server:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "10.0.5",
+          "matchCriteriaId": "2C102F52-8D8B-48FC-9511-9690D97E91D8"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://community.progress.com/s/article/WS-FTP-Server-Service-Pack-November-2026",
+      "source": "security@progress.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-115341",
+    "sourceIdentifier": "security@progress.com",
+    "published": "2026-11-09T17:17:11.663",
+    "lastModified": "2026-11-18T18:30:43.010",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Improper access restrictions in the Thin Client Web Transfer component of Progress Software WS_FTP Server versions prior to 2025.0.5 on Windows could allow an authenticated FTP user to access files outside their intended scope."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security@progress.com",
+      "affectedData": [
+       {
+        "vendor": "Progress Software",
+        "product": "WS_FTP Server",
+        "defaultStatus": "unaffected",
+        "platforms": [
+         "Windows"
+        ],
+        "versions": [
+         {
+          "version": "0",
+          "lessThan": "2025.0.5",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security@progress.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+        "baseScore": 7.7,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 3.1,
+       "impactScore": 4.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-09T17:11:27.817666Z",
+        "id": "CVE-2026-115341",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@progress.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-22"
+       },
+       {
+        "lang": "en",
+        "value": "CWE-862"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:progress:ws_ftp_server:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "10.0.5",
+          "matchCriteriaId": "2C102F52-8D8B-48FC-9511-9690D97E91D8"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://community.progress.com/s/article/WS-FTP-Server-Service-Pack-November-2026",
+      "source": "security@progress.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113549",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:48.800",
+    "lastModified": "2026-11-16T17:17:28.920",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by a NULL Pointer Dereference vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+        "baseScore": 5.5,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "NONE",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 3.6
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-16T17:14:19.489048Z",
+        "id": "CVE-2026-113549",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-476"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113551",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:48.963",
+    "lastModified": "2026-11-13T18:34:11.490",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by a Violation of Secure Design Principles vulnerability that could result in privilege escalation. A low-privileged attacker could leverage this vulnerability to gain elevated access. Exploitation of this issue does not require user interaction. Scope is changed."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+        "baseScore": 8.7,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "LOW"
+       },
+       "exploitabilityScore": 2.0,
+       "impactScore": 6.0
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+        "baseScore": 8.8,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.0,
+       "impactScore": 6.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-10T21:14:30.450030Z",
+        "id": "CVE-2026-113551",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-657"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113553",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:49.157",
+    "lastModified": "2026-11-13T18:32:45.333",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+        "baseScore": 7.8,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 5.9
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-11T04:56:54.481312Z",
+        "id": "CVE-2026-113553",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-787"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

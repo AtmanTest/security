@@ -1,0 +1,1857 @@
+{
+ "resultsPerPage": 12,
+ "startIndex": 0,
+ "totalResults": 23,
+ "format": "NVD_CVE",
+ "version": "2.0",
+ "timestamp": "2026-11-27T20:42:20.055",
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2026-121045",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:08.717",
+    "lastModified": "2026-11-05T15:35:32.160",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "UI misrepresentation in Browser in Google Chrome on on Mac prior to 157.0.8103.38 allowed a remote attacker leveraging social engineering to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L",
+        "baseScore": 5.4,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "LOW",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "LOW"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 2.5
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T21:00:22.157736Z",
+        "id": "CVE-2026-121045",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-451"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/563689651",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121133",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:21.793",
+    "lastModified": "2026-11-05T14:53:00.060",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Incorrect reference resolution in Images in Google Chrome on on Mac prior to 157.0.8103.38 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: High)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "baseScore": 8.1,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "HIGH",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.2,
+       "impactScore": 5.9
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T00:00:00+00:00",
+        "id": "CVE-2026-121133",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-706"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/574604188",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121164",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:24.313",
+    "lastModified": "2026-11-10T21:48:15.557",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Incorrect authorization in Views in Google Chrome on on Mac prior to 157.0.8103.38 allowed a remote attacker leveraging social engineering to bypass system access restrictions via a crafted HTML page. (Chromium security severity: Medium)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+        "baseScore": 6.5,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 3.6
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-09T20:28:36.206899Z",
+        "id": "CVE-2026-121164",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-863"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/568972388",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Issue Tracking"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121197",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:28.483",
+    "lastModified": "2026-11-10T21:47:36.890",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Out of bounds read in ANGLE in Google Chrome on on Mac prior to 157.0.8103.38 allowed a remote attacker to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
+        "baseScore": 7.4,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 4.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-09T18:58:16.890704Z",
+        "id": "CVE-2026-121197",
+        "options": [
+         {
+          "exploitation": "poc"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-125"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/566398391",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Issue Tracking"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/566398391",
+      "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+      "tags": [
+       "Issue Tracking"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121199",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:28.737",
+    "lastModified": "2026-11-05T14:51:20.610",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Missing authorization in Chromoting in Google Chrome on on Mac prior to 157.0.8103.38 allowed a local attacker to obtain sensitive information via a local program. (Chromium security severity: Medium)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+        "baseScore": 5.5,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 3.6
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T18:52:56.434807Z",
+        "id": "CVE-2026-121199",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-862"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/502023614",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121207",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:29.883",
+    "lastModified": "2026-11-10T21:47:22.687",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Uninitialized resource in Dawn in Google Chrome on on Mac prior to 157.0.8103.38 allowed a remote attacker to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
+        "baseScore": 7.4,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 2.8,
+       "impactScore": 4.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-09T19:07:19.755642Z",
+        "id": "CVE-2026-121207",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-908"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/563359278",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-121224",
+    "sourceIdentifier": "chrome-cve-admin@google.com",
+    "published": "2026-11-03T21:17:32.190",
+    "lastModified": "2026-11-05T14:51:09.750",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Security issue in Desktop in Google Chrome on on Mac prior to 157.0.8103.38 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: High)"
+     }
+    ],
+    "affected": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "affectedData": [
+       {
+        "vendor": "Google",
+        "product": "Chrome",
+        "versions": [
+         {
+          "version": "157.0.8103.38",
+          "lessThan": "157.0.8103.38",
+          "versionType": "custom",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "baseScore": 8.1,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "HIGH",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.2,
+       "impactScore": 5.9
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-04T00:00:00+00:00",
+        "id": "CVE-2026-121224",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "chrome-cve-admin@google.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-59"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "157.0.8103.38",
+          "matchCriteriaId": "3D027DBD-0C99-494F-90E6-3AE1BB156A9A"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://issues.chromium.org/issues/574922421",
+      "source": "chrome-cve-admin@google.com",
+      "tags": [
+       "Permissions Required"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113549",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:48.800",
+    "lastModified": "2026-11-16T17:17:28.920",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by a NULL Pointer Dereference vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+        "baseScore": 5.5,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "NONE",
+        "integrityImpact": "NONE",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 3.6
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-16T17:14:19.489048Z",
+        "id": "CVE-2026-113549",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-476"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113551",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:48.963",
+    "lastModified": "2026-11-13T18:34:11.490",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by a Violation of Secure Design Principles vulnerability that could result in privilege escalation. A low-privileged attacker could leverage this vulnerability to gain elevated access. Exploitation of this issue does not require user interaction. Scope is changed."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+        "baseScore": 8.7,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "LOW"
+       },
+       "exploitabilityScore": 2.0,
+       "impactScore": 6.0
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+        "baseScore": 8.8,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 2.0,
+       "impactScore": 6.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-10T21:14:30.450030Z",
+        "id": "CVE-2026-113551",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-657"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113553",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:49.157",
+    "lastModified": "2026-11-13T18:32:45.333",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+        "baseScore": 7.8,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 5.9
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-11T04:56:54.481312Z",
+        "id": "CVE-2026-113553",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-787"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113555",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:49.320",
+    "lastModified": "2026-11-13T18:30:55.617",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+        "baseScore": 7.8,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 5.9
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-10T00:00:00+00:00",
+        "id": "CVE-2026-113555",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-787"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-113557",
+    "sourceIdentifier": "psirt@adobe.com",
+    "published": "2026-11-10T21:18:49.487",
+    "lastModified": "2026-11-13T18:30:05.317",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Audition is affected by an Improper Input Validation vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue requires user interaction in that a victim must open a malicious file. Scope is changed."
+     }
+    ],
+    "affected": [
+     {
+      "source": "psirt@adobe.com",
+      "affectedData": [
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "26.5",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "26.5.3",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       },
+       {
+        "vendor": "Adobe",
+        "product": "Audition",
+        "defaultStatus": "unaffected",
+        "versions": [
+         {
+          "version": "0",
+          "lessThanOrEqual": "25.6.6",
+          "versionType": "semver",
+          "status": "affected"
+         },
+         {
+          "version": "27.0",
+          "versionType": "semver",
+          "status": "unaffected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "psirt@adobe.com",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+        "baseScore": 8.6,
+        "baseSeverity": "HIGH",
+        "attackVector": "LOCAL",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 1.8,
+       "impactScore": 6.0
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-11-10T21:11:19.666364Z",
+        "id": "CVE-2026-113557",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "psirt@adobe.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-20"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "operator": "AND",
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "25.6.6",
+          "matchCriteriaId": "64CABA91-0C75-41A3-B366-74356DEDC3F4"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:adobe:audition:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "26.0",
+          "versionEndExcluding": "26.5.3",
+          "matchCriteriaId": "4BCECB97-7A5F-45E6-ACED-29A755C5B077"
+         }
+        ]
+       },
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "387021A0-AF36-463C-A605-32EA7DAC172E"
+         },
+         {
+          "vulnerable": false,
+          "criteria": "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*",
+          "matchCriteriaId": "A2572D17-1DE6-457B-99CC-64AFD54487EA"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://www.adobe.com/trust/security/products/audition/apsb26-102.html",
+      "source": "psirt@adobe.com",
+      "tags": [
+       "Vendor Advisory"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -874,6 +874,23 @@ static void marquise(cairo_t *cr, const modele_t *m, double VW, double VH)
         txt(cr, xx, y + 25, SANS, 9.6, 0, a2(TXT, 0.70), texte);
     cairo_restore(cr);
 
+    /* fondu aux deux extrémités : une marquise coupée au milieu d'un mot se lit
+     * comme un défaut d'affichage */
+    cairo_pattern_t *fg = cairo_pattern_create_linear(M + 116, 0, M + 156, 0);
+    cairo_pattern_add_color_stop_rgba(fg, 0, 0.02, 0.03, 0.05, 0.95);
+    cairo_pattern_add_color_stop_rgba(fg, 1, 0.02, 0.03, 0.05, 0);
+    cairo_set_source(cr, fg);
+    cairo_rectangle(cr, M + 116, y + 2, 40, 36);
+    cairo_fill(cr);
+    cairo_pattern_destroy(fg);
+    fg = cairo_pattern_create_linear(VW - M - 60, 0, VW - M - 20, 0);
+    cairo_pattern_add_color_stop_rgba(fg, 0, 0.02, 0.03, 0.05, 0);
+    cairo_pattern_add_color_stop_rgba(fg, 1, 0.02, 0.03, 0.05, 0.95);
+    cairo_set_source(cr, fg);
+    cairo_rectangle(cr, VW - M - 60, y + 2, 40, 36);
+    cairo_fill(cr);
+    cairo_pattern_destroy(fg);
+
     txt(cr, M + 14, y + 21, SANS, 7.2, 1, a2(ACC, 0.9), "DERNIÈRES");
     txt(cr, M + 14, y + 32, SANS, 7.2, 1, a2(ACC, 0.9), "FAILLES");
 }

@@ -99,10 +99,11 @@ if [ $? = 0 ]; then
     desktop-file-validate org.taz.security.desktop 2>/tmp/security-desktop.log
     verifie $? "entrée .desktop valide"
 fi
-./security --version | grep -q "^SECURITY 1.0.0"
-verifie $? "--version annonce 1.0.0"
-grep -q 'APP_VERSION "1.0.0"' security.h && [ "$(cat VERSION)" = "1.0.0" ]
-verifie $? "VERSION et APP_VERSION d'accord"
+v=$(cat VERSION)
+./security --version | grep -q "^SECURITY $v"
+verifie $? "--version annonce $v"
+grep -q "APP_VERSION \"$v\"" security.h
+verifie $? "VERSION et APP_VERSION d'accord ($v)"
 
 echo
 echo "$ok ok, $ko ko"
